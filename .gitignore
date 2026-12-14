@@ -1,0 +1,29 @@
+# Datos privados de captura (Regla §13 A2: nunca subir a git)
+a2-data/
+captures/
+Capture/
+Omada_Report/
+analysis/ns/duckdb-results.txt
+docs/consentimiento-registro-trafico.pdf
+*.pcap
+*.pcap[0-9]*
+*.pcapng
+home-logs*.zip
+*.duckdb
+*.duckdb.wal
+*.ndjson
+*.exe
+
+# Secretos y configuración local
+.env
+PROXMOX-LAB/config/.env
+*.pem
+*.crt
+*.key
+
+# Entornos y temporales
+.venv/
+__pycache__/
+*.pyc
+logs/*.log
+analysis/ns/duckdb.exe
